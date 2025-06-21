@@ -1,4 +1,4 @@
-Configuration file is relatively simple.
+Configuration file for the BiomeAnnouncer plugin.
 
 ```yaml
 # Update Checker Settings
