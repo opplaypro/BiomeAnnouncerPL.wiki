@@ -45,4 +45,8 @@ enabled-worlds:
   - "world"
   - "world_nether"
   - "world_the_end"
+
+# change to name of YAML file that contains translations for biomes (default is Polish)
+# if file not found translates to english in a sloppy way
+language: "pl_PL"
 ```
